@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RLVNT | Streetwear</title>
+<meta name="description" content="RLVNT. Graphic streetwear built on football, cinema and street culture. Every piece 800 EGP.">
+<link rel="icon" href="images/logo.png"><meta name="theme-color" content="#111111"><meta property="og:title" content="RLVNT | Streetwear"><meta property="og:description" content="Graphic streetwear. Every piece 800 EGP. Cash on delivery."><meta property="og:image" content="images/real-madrid-set.jpg"><meta property="og:type" content="website">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="annc" id="annc">Cash on delivery · 3 to 5 day delivery · 800 EGP every piece</div>
+<div class="progress" id="progress"></div>
+<header id="nav">
+  <a class="brand" href="#top"><img src="images/logo.png" alt="RLVNT"></a>
+  <nav><a href="#shop">Shop</a><a href="#story">Story</a><a href="policies.html">Policies</a></nav>
+  <button id="cartBtn" class="cartbtn" aria-label="Open cart">Cart <span id="count">0</span></button>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-bg"></div>
+  <div class="floaters" id="floaters" aria-hidden="true"></div>
+  <div class="hero-copy">
+    <p class="eyebrow reveal">Winter Collection</p>
+    <h1 id="headline" aria-label="Wear what's relevant">WEAR WHAT'S<br>RELEVANT</h1>
+    <p class="sub reveal" id="heroSub">Graphic pieces from football, film and the street. Every piece 800 EGP.</p>
+    <div class="cta reveal"><a class="btn" href="#shop">Shop the drop</a><button class="btn ghost" id="askBtn">Ask the assistant</button></div>
+  </div>
+  <div class="scroll-hint">Scroll</div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track"><span>RLVNT STREETWEAR</span><span class="mq-price">800 EGP EVERY PIECE</span><span>WINTER COLLECTION</span><span>OVERSIZED FITS</span><span>RLVNT STREETWEAR</span><span class="mq-price">800 EGP EVERY PIECE</span><span>WINTER COLLECTION</span><span>OVERSIZED FITS</span></div></div>
+
+<section class="shop" id="shop">
+  <div class="shop-head reveal"><h2>The Drop</h2>
+    <div class="filters" id="filters"></div></div>
+  <div class="tools"><input id="q" type="search" placeholder="Search pieces..." aria-label="Search"><select id="sort" aria-label="Sort"><option value="new">Featured</option><option value="az">Name A-Z</option><option value="za">Name Z-A</option></select><span id="resCount"></span></div>
+  <div id="grid" class="grid"></div>
+</section>
+
+<section class="story" id="story">
+  <div class="story-in reveal">
+    <h2>Culture on cotton.</h2>
+    <p>RLVNT pulls from football heritage, cinema, music and urban culture. Heavyweight fabrics, clean stitching and prints built to last. Oversized on purpose.</p>
+    <div class="pillars"><div><b>01</b>Cultural relevance</div><div><b>02</b>Visual impact</div><div><b>03</b>Everyday quality</div><div><b>04</b>Transparent service</div></div>
+  </div>
+</section>
+
+<footer><img src="images/logo.png" alt="RLVNT"><div><a href="policies.html">Ordering, shipping, returns, care and privacy</a><p id="footSupport">Prices in EGP. Support: youssefabady6@gmail.com · +201270383409</p></div></footer>
+
+<div class="qv" id="qv"><div class="qvbox"><button id="qvClose" class="x" aria-label="Close">×</button><div id="qvBody" class="qvbody"></div></div></div>
+<div class="scrim" id="scrim"></div>
+<aside id="cart" class="drawer" aria-label="Cart">
+  <div class="drawer-head"><h3>Your cart</h3><button id="closeCart" class="x" aria-label="Close">×</button></div>
+  <div id="cartItems" class="cart-items"></div>
+  <div class="drawer-foot" id="foot">
+    <div class="sum"><span>Subtotal</span><span><span id="sub">0</span> EGP</span></div>
+    <div class="sum"><span>Shipping (3 to 5 days)</span><span><span id="ship">0</span> EGP</span></div>
+    <div class="total"><span>Total, cash on delivery</span><b><span id="total">0</span> EGP</b></div>
+    <button class="btn full" id="checkoutBtn">Place order</button>
+    <p class="note">Pay cash when your order arrives. All sizes available.</p></div>
+  <form id="orderForm" class="orderform hidden" novalidate>
+    <h4>Delivery details</h4>
+    <label>Full name<input name="name" required maxlength="80" autocomplete="name"></label>
+    <label>Phone / WhatsApp<input name="phone" required maxlength="20" inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx"></label>
+    <label>City / governorate<input name="city" required maxlength="60"></label>
+    <label>Address<textarea name="address" required maxlength="300" rows="2"></textarea></label>
+    <label>Notes (optional)<input name="notes" maxlength="300"></label>
+    <input name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <p class="err" id="orderErr"></p>
+    <button class="btn full" id="submitOrder">Confirm order · <span id="total2">0</span> EGP</button>
+    <button type="button" class="btn ghost full" id="backCart">Back to cart</button>
+  </form>
+  <div id="orderDone" class="orderdone hidden"></div>
+  </aside>
+
+<button id="chatFab" class="fab" aria-label="Open assistant"><span class="fi"><img src="images/logo.png" alt=""></span><span class="lb">Ask RLVNT</span></button>
+<section id="chat" class="chat" aria-label="RLVNT assistant">
+  <div class="chat-head"><div class="av"><img src="images/logo.png" alt="RLVNT"></div><div class="tt"><b>RLVNT Assistant</b><small>Online · English · عربي</small></div><button id="chatClose" class="x" aria-label="Close">×</button></div>
+  <div id="log" class="log"></div>
+  <div id="chips" class="chips"></div>
+  <form id="form"><input id="input" placeholder="Ask anything · اسأل أي حاجة" autocomplete="off" maxlength="500" dir="auto"><button aria-label="Send">➤</button></form>
+  <div class="chat-foot" id="chatFoot">AI assistant. For anything unsure, WhatsApp +201270383409</div>
+</section>
+<button id="toTop" class="totop" aria-label="Back to top">↑</button>
+<div id="toast" class="toast"></div>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>
